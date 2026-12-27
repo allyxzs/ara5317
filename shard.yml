@@ -1,0 +1,7 @@
+name: ara5317
+version: 1.0.0
+description: ARA 5317 Chronicler Healthy Habits mind agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
